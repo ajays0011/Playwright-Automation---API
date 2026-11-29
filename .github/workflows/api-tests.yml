@@ -31,7 +31,7 @@ env:
 jobs:
   api-tests:
     name: API Tests - ${{ github.event.inputs.environment || 'dev' }}
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 30
 
     # GitHub Environment — loads env-specific secrets and variables
