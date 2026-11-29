@@ -1,0 +1,20 @@
+[15:36:10.195] debug: [TestHelpers] Generated unique username: clear_all_gfd5srbu
+[15:36:10.195] info: [AccountService] Creating user: clear_all_gfd5srbu
+[15:36:10.195] info: [ApiClient] ➡️  REQUEST
+[15:36:10.666] info: [ApiClient] ⬅️  RESPONSE
+[15:36:10.667] debug: [TokenManager] Custom credentials set for user: clear_all_gfd5srbu
+[15:36:10.667] info: [TokenManager] Generating token for user: clear_all_gfd5srbu on dev
+[15:36:11.420] info: [TokenManager] Token generated successfully. Expires: 2026-12-06T15:36:10.707Z
+[15:36:11.420] debug: [ApiClient] Auth token set: eyJhbGciOiJIUzI1NiIs...
+[15:36:11.420] info: [BookStoreService] Adding books to user collection
+[15:36:11.420] info: [ApiClient] ➡️  REQUEST
+[15:36:11.624] info: [ApiClient] ⬅️  RESPONSE
+[15:36:11.626] info: [BookStoreService] Deleting all books for user: fafa94c0-24cd-4a75-b81a-23f01e8d6bea
+[15:36:11.626] info: [ApiClient] ➡️  REQUEST
+[15:36:12.141] info: [ApiClient] ⬅️  RESPONSE
+[15:36:12.142] info: [AccountService] Getting user profile: fafa94c0-24cd-4a75-b81a-23f01e8d6bea
+[15:36:12.142] info: [ApiClient] ➡️  REQUEST
+[15:36:12.347] info: [ApiClient] ⬅️  RESPONSE
+[15:36:12.349] info: [AccountService] Deleting user: fafa94c0-24cd-4a75-b81a-23f01e8d6bea
+[15:36:12.349] info: [ApiClient] ➡️  REQUEST
+[15:36:12.754] info: [ApiClient] ⬅️  RESPONSE

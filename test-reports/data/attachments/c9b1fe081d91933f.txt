@@ -1,0 +1,6 @@
+[15:34:51.926] info: [Fixtures] API Client created
+[15:34:51.927] debug: [TestHelpers] Generated unique username: create_schema_ivdmbzwd
+[15:34:51.927] info: [AccountService] Creating user: create_schema_ivdmbzwd
+[15:34:51.927] info: [ApiClient] ➡️  REQUEST
+[15:34:52.552] info: [ApiClient] ⬅️  RESPONSE
+[15:34:52.560] debug: [SchemaValidator] Schema validation passed

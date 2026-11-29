@@ -1,0 +1,25 @@
+[15:34:58.895] debug: [TestHelpers] Generated unique username: testuser_dgavrhbc
+[15:34:58.896] info: [AccountService] Creating user: testuser_dgavrhbc
+[15:34:58.896] info: [ApiClient] ➡️  REQUEST
+[15:34:59.687] info: [ApiClient] ⬅️  RESPONSE
+[15:34:59.688] info: [AccountService] User created successfully: 47b39c5a-75e2-47e5-bf76-fade9cf4206a
+[15:34:59.689] info: [Fixtures] Test user created: 47b39c5a-75e2-47e5-bf76-fade9cf4206a (testuser_dgavrhbc)
+[15:34:59.689] debug: [TokenManager] Custom credentials set for user: testuser_dgavrhbc
+[15:34:59.689] info: [TokenManager] Generating token for user: testuser_dgavrhbc on dev
+[15:35:01.013] info: [TokenManager] Token generated successfully. Expires: 2026-12-06T15:34:59.733Z
+[15:35:01.013] debug: [ApiClient] Auth token set: eyJhbGciOiJIUzI1NiIs...
+[15:35:01.014] debug: [TokenManager] Custom credentials set for user: testuser_dgavrhbc
+[15:35:01.014] info: [TokenManager] Generating token for user: testuser_dgavrhbc on dev
+[15:35:01.890] info: [TokenManager] Token generated successfully. Expires: 2026-12-06T15:35:01.057Z
+[15:35:01.890] debug: [ApiClient] Auth token set: eyJhbGciOiJIUzI1NiIs...
+[15:35:01.890] info: [Fixtures] Authenticated API Client created with token for user: testuser_dgavrhbc
+[15:35:01.891] info: [AccountService] Getting user profile: 47b39c5a-75e2-47e5-bf76-fade9cf4206a
+[15:35:01.891] info: [ApiClient] ➡️  REQUEST
+[15:35:03.836] info: [ApiClient] ⬅️  RESPONSE
+[15:35:03.839] debug: [TokenManager] Custom credentials set for user: testuser_dgavrhbc
+[15:35:03.839] debug: [TokenManager] Returning cached token
+[15:35:03.839] debug: [ApiClient] Auth token set: eyJhbGciOiJIUzI1NiIs...
+[15:35:03.839] info: [AccountService] Deleting user: 47b39c5a-75e2-47e5-bf76-fade9cf4206a
+[15:35:03.840] info: [ApiClient] ➡️  REQUEST
+[15:35:04.120] warn: [ApiClient] ⬅️  RESPONSE
+[15:35:04.122] info: [Fixtures] Test user cleaned up: 47b39c5a-75e2-47e5-bf76-fade9cf4206a

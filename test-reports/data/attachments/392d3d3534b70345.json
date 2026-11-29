@@ -1,0 +1,18 @@
+{
+  "statusCode": 201,
+  "responseTime": "563ms",
+  "headers": {
+    "server": "nginx/1.17.10 (Ubuntu)",
+    "date": "Sun, 29 Nov 2026 15:35:49 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "content-length": "89",
+    "connection": "keep-alive",
+    "x-powered-by": "Express",
+    "etag": "W/\"59-9rLTK5xQIaSJbQ8Yo6vNx3nvHF4\""
+  },
+  "body": {
+    "userID": "f4c8180b-6b02-4f30-86e5-9365b9bd44ad",
+    "username": "del_nx_dyfjudly",
+    "books": []
+  }
+}
