@@ -1,7 +1,0 @@
-[11:28:21.311] info: [Fixtures] API Client created
-[11:28:21.312] debug: [TestHelpers] Generated unique username: create_schema_romx20jb
-[11:28:21.312] info: [AccountService] Creating user: create_schema_romx20jb
-[11:28:21.312] info: [ApiClient] ➡️  REQUEST
-[11:28:22.454] info: [ApiClient] ⬅️  RESPONSE
-[11:28:22.462] debug: [SchemaValidator] SchemaValidator initialized with AJV
-[11:28:22.493] debug: [SchemaValidator] Schema validation passed
