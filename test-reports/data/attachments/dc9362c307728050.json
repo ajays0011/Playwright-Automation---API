@@ -1,0 +1,18 @@
+{
+  "statusCode": 201,
+  "responseTime": "563ms",
+  "headers": {
+    "server": "nginx/1.17.10 (Ubuntu)",
+    "date": "Thu, 03 Dec 2026 00:19:16 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "content-length": "92",
+    "connection": "keep-alive",
+    "x-powered-by": "Express",
+    "etag": "W/\"5c-9ZgPY9NsWb1H7CR9Bf/tiMXB1+0\""
+  },
+  "body": {
+    "userID": "063abc95-22e5-4d9e-bce6-931232f76183",
+    "username": "add_empty_1ch8gktb",
+    "books": []
+  }
+}

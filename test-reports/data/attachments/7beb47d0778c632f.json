@@ -1,0 +1,13 @@
+{
+  "method": "DELETE",
+  "url": "/BookStore/v1/Book",
+  "headers": {
+    "Content-Type": "application/json",
+    "Accept": "application/json",
+    "Authorization": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyTmFtZSI6ImRlbF9ueF96bjgwbDR1cSIsInBhc3N3b3JkIjoiVGVzdEB6cjRsazc3ZDFBIiwiaWF0IjoxNzk2MjU3MTU5fQ.rt9ZXeoMKgjsDF4HqacGVs1I0LeucAkrrlz9puY6JHc"
+  },
+  "body": {
+    "isbn": "9781449325862",
+    "userId": "ca4cbcc9-df9e-4b01-a0d3-1855f9b01541"
+  }
+}

@@ -1,0 +1,6 @@
+[00:18:54.762] info: [Fixtures] API Client created
+[00:18:54.763] info: [BookStoreService] Fetching book with ISBN: 9781449325862
+[00:18:54.763] info: [ApiClient] ➡️  REQUEST
+[00:18:54.910] info: [ApiClient] ⬅️  RESPONSE
+[00:18:54.914] debug: [SchemaValidator] SchemaValidator initialized with AJV
+[00:18:54.935] debug: [SchemaValidator] Schema validation passed
