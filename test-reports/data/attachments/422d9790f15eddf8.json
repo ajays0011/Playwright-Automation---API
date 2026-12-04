@@ -1,0 +1,19 @@
+{
+  "statusCode": 200,
+  "responseTime": "828ms",
+  "headers": {
+    "server": "nginx/1.17.10 (Ubuntu)",
+    "date": "Fri, 04 Dec 2026 03:05:40 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "content-length": "294",
+    "connection": "keep-alive",
+    "x-powered-by": "Express",
+    "etag": "W/\"126-na1lI7nx3FVcwFdeQEEHrwPFUqM\""
+  },
+  "body": {
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyTmFtZSI6ImF1dGhfcG9zX3lwNnlnOWdiIiwicGFzc3dvcmQiOiJUZXN0QHY0NXI3MzdhMUEiLCJpYXQiOjE3OTYzNTM1Mzl9.RbacQSGk9SLl6XjceNIOOkv3mFokuCKSW0fiLwTIqRQ",
+    "expires": "2026-12-11T03:05:39.515Z",
+    "status": "Success",
+    "result": "User authorized successfully."
+  }
+}

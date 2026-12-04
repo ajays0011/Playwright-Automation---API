@@ -1,0 +1,25 @@
+[03:05:45.406] debug: [TestHelpers] Generated unique username: testuser_7l0gax9d
+[03:05:45.406] info: [AccountService] Creating user: testuser_7l0gax9d
+[03:05:45.406] info: [ApiClient] ➡️  REQUEST
+[03:05:46.090] info: [ApiClient] ⬅️  RESPONSE
+[03:05:46.091] info: [AccountService] User created successfully: 0489f33c-8160-4dc0-9866-35554a7dc226
+[03:05:46.091] info: [Fixtures] Test user created: 0489f33c-8160-4dc0-9866-35554a7dc226 (testuser_7l0gax9d)
+[03:05:46.091] debug: [TokenManager] Custom credentials set for user: testuser_7l0gax9d
+[03:05:46.091] info: [TokenManager] Generating token for user: testuser_7l0gax9d on dev
+[03:05:46.878] info: [TokenManager] Token generated successfully. Expires: 2026-12-11T03:05:46.143Z
+[03:05:46.878] debug: [ApiClient] Auth token set: eyJhbGciOiJIUzI1NiIs...
+[03:05:46.879] debug: [TokenManager] Custom credentials set for user: testuser_7l0gax9d
+[03:05:46.879] info: [TokenManager] Generating token for user: testuser_7l0gax9d on dev
+[03:05:48.605] error: [TokenManager] Token generation failed: Status=200, Body={"token":null,"expires":null,"status":"Failed","result":"User authorization failed."}
+[03:05:48.605] error: [TokenManager] Token generation failed
+[03:05:48.605] warn: [Fixtures] Failed to generate token for authenticated client. Some tests may fail.
+[03:05:48.606] info: [AccountService] Getting user profile: 851eb788-3b1c-47cb-a220-475f70cf60d7
+[03:05:48.606] info: [ApiClient] ➡️  REQUEST
+[03:05:48.697] warn: [ApiClient] ⬅️  RESPONSE
+[03:05:48.699] debug: [TokenManager] Custom credentials set for user: testuser_7l0gax9d
+[03:05:48.699] debug: [TokenManager] Returning cached token
+[03:05:48.699] debug: [ApiClient] Auth token set: eyJhbGciOiJIUzI1NiIs...
+[03:05:48.699] info: [AccountService] Deleting user: 0489f33c-8160-4dc0-9866-35554a7dc226
+[03:05:48.699] info: [ApiClient] ➡️  REQUEST
+[03:05:51.236] info: [ApiClient] ⬅️  RESPONSE
+[03:05:51.237] info: [Fixtures] Test user cleaned up: 0489f33c-8160-4dc0-9866-35554a7dc226

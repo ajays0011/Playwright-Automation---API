@@ -1,0 +1,16 @@
+[03:02:42.269] debug: [DataProvider] Loaded test data from: /home/runner/work/Playwright-Automation---API/Playwright-Automation---API/test-data/negative/invalid-auth.json
+[03:02:42.277] info: [Fixtures] API Client created
+[03:02:42.278] info: [ApiClient] ➡️  REQUEST
+[03:02:42.371] warn: [ApiClient] ⬅️  RESPONSE
+[03:02:42.373] info: [ApiClient] ➡️  REQUEST
+[03:02:42.466] warn: [ApiClient] ⬅️  RESPONSE
+[03:02:42.468] info: [ApiClient] ➡️  REQUEST
+[03:02:42.572] warn: [ApiClient] ⬅️  RESPONSE
+[03:02:42.574] info: [ApiClient] ➡️  REQUEST
+[03:02:42.669] warn: [ApiClient] ⬅️  RESPONSE
+[03:02:42.670] info: [ApiClient] ➡️  REQUEST
+[03:02:42.767] warn: [ApiClient] ⬅️  RESPONSE
+[03:02:42.769] info: [ApiClient] ➡️  REQUEST
+[03:02:42.863] warn: [ApiClient] ⬅️  RESPONSE
+[03:02:42.865] info: [ApiClient] ➡️  REQUEST
+[03:03:42.284] error: [ApiClient] Request failed: POST /Account/v1/GenerateToken
