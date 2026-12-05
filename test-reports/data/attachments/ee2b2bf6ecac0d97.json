@@ -1,9 +1,0 @@
-{
-  "method": "GET",
-  "url": "/Account/v1/User/invalid-uuid",
-  "headers": {
-    "Content-Type": "application/json",
-    "Accept": "application/json",
-    "Authorization": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyTmFtZSI6InRlc3R1c2VyX2JwNmNxMnRjIiwicGFzc3dvcmQiOiJUZXN0QGR4c29uZGhlMUEiLCJpYXQiOjE3OTYzNTM1NTJ9.5U9rB0u5HzQAbDYZnyHV7AFcPofhh2F_IbHfv4ce7Og"
-  }
-}
