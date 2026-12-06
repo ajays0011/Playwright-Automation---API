@@ -1,0 +1,33 @@
+[10:14:46.021] debug: [TestHelpers] Generated unique username: testuser_dfqsbyge
+[10:14:46.021] info: [AccountService] Creating user: testuser_dfqsbyge
+[10:14:46.021] info: [ApiClient] ➡️  REQUEST
+[10:14:46.487] info: [ApiClient] ⬅️  RESPONSE
+[10:14:46.488] info: [AccountService] User created successfully: 31838ae5-e381-43ed-89ca-d2199e9948f8
+[10:14:46.488] info: [Fixtures] Test user created: 31838ae5-e381-43ed-89ca-d2199e9948f8 (testuser_dfqsbyge)
+[10:14:46.488] debug: [TokenManager] Custom credentials set for user: testuser_dfqsbyge
+[10:14:46.488] info: [TokenManager] Generating token for user: testuser_dfqsbyge on dev
+[10:14:47.234] info: [TokenManager] Token generated successfully. Expires: 2026-12-13T10:14:46.539Z
+[10:14:47.234] debug: [ApiClient] Auth token set: eyJhbGciOiJIUzI1NiIs...
+[10:14:47.235] debug: [TokenManager] Custom credentials set for user: testuser_dfqsbyge
+[10:14:47.235] info: [TokenManager] Generating token for user: testuser_dfqsbyge on dev
+[10:14:48.496] info: [TokenManager] Token generated successfully. Expires: 2026-12-13T10:14:47.285Z
+[10:14:48.496] debug: [ApiClient] Auth token set: eyJhbGciOiJIUzI1NiIs...
+[10:14:48.496] info: [Fixtures] Authenticated API Client created with token for user: testuser_dfqsbyge
+[10:14:48.496] info: [BookStoreService] Adding books to user collection
+[10:14:48.496] info: [ApiClient] ➡️  REQUEST
+[10:14:48.591] warn: [ApiClient] ⬅️  RESPONSE
+[10:14:48.592] warn: [ApiClient] Received 401, attempting token refresh and retry...
+[10:14:48.592] info: [TokenManager] Forcing token refresh
+[10:14:48.592] debug: [TokenManager] Token invalidated
+[10:14:48.593] info: [TokenManager] Generating token for user: testuser_dfqsbyge on dev
+[10:14:49.805] info: [TokenManager] Token generated successfully. Expires: 2026-12-13T10:14:48.643Z
+[10:14:49.805] debug: [ApiClient] Auth token set: eyJhbGciOiJIUzI1NiIs...
+[10:14:49.806] info: [ApiClient] ➡️  REQUEST
+[10:14:49.898] warn: [ApiClient] ⬅️  RESPONSE
+[10:14:49.900] debug: [TokenManager] Custom credentials set for user: testuser_dfqsbyge
+[10:14:49.900] debug: [TokenManager] Returning cached token
+[10:14:49.901] debug: [ApiClient] Auth token set: eyJhbGciOiJIUzI1NiIs...
+[10:14:49.901] info: [AccountService] Deleting user: 31838ae5-e381-43ed-89ca-d2199e9948f8
+[10:14:49.901] info: [ApiClient] ➡️  REQUEST
+[10:14:50.811] warn: [ApiClient] ⬅️  RESPONSE
+[10:14:50.812] info: [Fixtures] Test user cleaned up: 31838ae5-e381-43ed-89ca-d2199e9948f8

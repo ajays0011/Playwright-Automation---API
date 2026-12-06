@@ -1,0 +1,33 @@
+[10:13:40.704] debug: [TestHelpers] Generated unique username: testuser_xam20m9y
+[10:13:40.704] info: [AccountService] Creating user: testuser_xam20m9y
+[10:13:40.704] info: [ApiClient] ➡️  REQUEST
+[10:13:41.419] info: [ApiClient] ⬅️  RESPONSE
+[10:13:41.420] info: [AccountService] User created successfully: 2b522a6f-1e69-4342-a127-c82e5c9671d0
+[10:13:41.420] info: [Fixtures] Test user created: 2b522a6f-1e69-4342-a127-c82e5c9671d0 (testuser_xam20m9y)
+[10:13:41.421] debug: [TokenManager] Custom credentials set for user: testuser_xam20m9y
+[10:13:41.421] info: [TokenManager] Generating token for user: testuser_xam20m9y on dev
+[10:13:42.662] info: [TokenManager] Token generated successfully. Expires: 2026-12-13T10:13:41.469Z
+[10:13:42.662] debug: [ApiClient] Auth token set: eyJhbGciOiJIUzI1NiIs...
+[10:13:42.663] debug: [TokenManager] Custom credentials set for user: testuser_xam20m9y
+[10:13:42.663] info: [TokenManager] Generating token for user: testuser_xam20m9y on dev
+[10:13:43.944] info: [TokenManager] Token generated successfully. Expires: 2026-12-13T10:13:42.711Z
+[10:13:43.944] debug: [ApiClient] Auth token set: eyJhbGciOiJIUzI1NiIs...
+[10:13:43.944] info: [Fixtures] Authenticated API Client created with token for user: testuser_xam20m9y
+[10:13:43.945] info: [AccountService] Getting user profile: 83b60511-1aee-480a-9cd2-22691d06d7d5
+[10:13:43.945] info: [ApiClient] ➡️  REQUEST
+[10:13:44.036] warn: [ApiClient] ⬅️  RESPONSE
+[10:13:44.037] warn: [ApiClient] Received 401, attempting token refresh and retry...
+[10:13:44.037] info: [TokenManager] Forcing token refresh
+[10:13:44.037] debug: [TokenManager] Token invalidated
+[10:13:44.037] info: [TokenManager] Generating token for user: testuser_xam20m9y on dev
+[10:13:45.159] info: [TokenManager] Token generated successfully. Expires: 2026-12-13T10:13:44.085Z
+[10:13:45.159] debug: [ApiClient] Auth token set: eyJhbGciOiJIUzI1NiIs...
+[10:13:45.159] info: [ApiClient] ➡️  REQUEST
+[10:13:45.251] warn: [ApiClient] ⬅️  RESPONSE
+[10:13:45.253] debug: [TokenManager] Custom credentials set for user: testuser_xam20m9y
+[10:13:45.253] debug: [TokenManager] Returning cached token
+[10:13:45.253] debug: [ApiClient] Auth token set: eyJhbGciOiJIUzI1NiIs...
+[10:13:45.253] info: [AccountService] Deleting user: 2b522a6f-1e69-4342-a127-c82e5c9671d0
+[10:13:45.253] info: [ApiClient] ➡️  REQUEST
+[10:13:47.008] warn: [ApiClient] ⬅️  RESPONSE
+[10:13:47.010] info: [Fixtures] Test user cleaned up: 2b522a6f-1e69-4342-a127-c82e5c9671d0

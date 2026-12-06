@@ -1,0 +1,18 @@
+{
+  "statusCode": 200,
+  "responseTime": "196ms",
+  "headers": {
+    "server": "nginx/1.17.10 (Ubuntu)",
+    "date": "Sun, 06 Dec 2026 10:15:19 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "content-length": "92",
+    "connection": "keep-alive",
+    "x-powered-by": "Express",
+    "etag": "W/\"5c-8gKrdjDp+IIb2cuAkqFjrzDCtGU\""
+  },
+  "body": {
+    "userId": "8495a497-98b1-4077-93a4-d1207d03d8b4",
+    "username": "clear_all_bqrpayv7",
+    "books": []
+  }
+}

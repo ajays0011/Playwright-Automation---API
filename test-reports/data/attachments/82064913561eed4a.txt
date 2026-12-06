@@ -1,0 +1,25 @@
+[10:13:50.794] debug: [TestHelpers] Generated unique username: testuser_lsxoglcr
+[10:13:50.794] info: [AccountService] Creating user: testuser_lsxoglcr
+[10:13:50.794] info: [ApiClient] ➡️  REQUEST
+[10:13:51.345] info: [ApiClient] ⬅️  RESPONSE
+[10:13:51.347] info: [AccountService] User created successfully: 5bfb5135-e57e-4149-b881-41dd989eb79a
+[10:13:51.347] info: [Fixtures] Test user created: 5bfb5135-e57e-4149-b881-41dd989eb79a (testuser_lsxoglcr)
+[10:13:51.347] debug: [TokenManager] Custom credentials set for user: testuser_lsxoglcr
+[10:13:51.347] info: [TokenManager] Generating token for user: testuser_lsxoglcr on dev
+[10:13:52.129] info: [TokenManager] Token generated successfully. Expires: 2026-12-13T10:13:51.400Z
+[10:13:52.130] debug: [ApiClient] Auth token set: eyJhbGciOiJIUzI1NiIs...
+[10:13:52.130] debug: [TokenManager] Custom credentials set for user: testuser_lsxoglcr
+[10:13:52.130] info: [TokenManager] Generating token for user: testuser_lsxoglcr on dev
+[10:13:52.903] info: [TokenManager] Token generated successfully. Expires: 2026-12-13T10:13:52.181Z
+[10:13:52.903] debug: [ApiClient] Auth token set: eyJhbGciOiJIUzI1NiIs...
+[10:13:52.903] info: [Fixtures] Authenticated API Client created with token for user: testuser_lsxoglcr
+[10:13:52.903] info: [AccountService] Deleting user: 90eb039d-e3f0-43ba-882e-c5db11e4729f
+[10:13:52.903] info: [ApiClient] ➡️  REQUEST
+[10:13:52.993] info: [ApiClient] ⬅️  RESPONSE
+[10:13:52.997] debug: [TokenManager] Custom credentials set for user: testuser_lsxoglcr
+[10:13:52.997] debug: [TokenManager] Returning cached token
+[10:13:52.997] debug: [ApiClient] Auth token set: eyJhbGciOiJIUzI1NiIs...
+[10:13:52.997] info: [AccountService] Deleting user: 5bfb5135-e57e-4149-b881-41dd989eb79a
+[10:13:52.997] info: [ApiClient] ➡️  REQUEST
+[10:13:53.902] warn: [ApiClient] ⬅️  RESPONSE
+[10:13:53.905] info: [Fixtures] Test user cleaned up: 5bfb5135-e57e-4149-b881-41dd989eb79a

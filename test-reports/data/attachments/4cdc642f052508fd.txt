@@ -1,0 +1,4 @@
+[10:13:42.649] info: [Fixtures] API Client created
+[10:13:42.649] info: [AccountService] Checking authorization for user: nonexistent_user_xyz_12345
+[10:13:42.649] info: [ApiClient] ➡️  REQUEST
+[10:13:43.403] warn: [ApiClient] ⬅️  RESPONSE

@@ -1,0 +1,20 @@
+[10:14:39.660] debug: [TestHelpers] Generated unique username: add_dup_neendq9h
+[10:14:39.660] info: [AccountService] Creating user: add_dup_neendq9h
+[10:14:39.660] info: [ApiClient] ➡️  REQUEST
+[10:14:40.089] info: [ApiClient] ⬅️  RESPONSE
+[10:14:40.091] debug: [TokenManager] Custom credentials set for user: add_dup_neendq9h
+[10:14:40.091] info: [TokenManager] Generating token for user: add_dup_neendq9h on dev
+[10:14:40.860] info: [TokenManager] Token generated successfully. Expires: 2026-12-13T10:14:40.141Z
+[10:14:40.860] debug: [ApiClient] Auth token set: eyJhbGciOiJIUzI1NiIs...
+[10:14:40.860] info: [BookStoreService] Adding books to user collection
+[10:14:40.861] info: [ApiClient] ➡️  REQUEST
+[10:14:41.078] info: [ApiClient] ⬅️  RESPONSE
+[10:14:41.079] info: [BookStoreService] Adding books to user collection
+[10:14:41.079] info: [ApiClient] ➡️  REQUEST
+[10:14:41.268] warn: [ApiClient] ⬅️  RESPONSE
+[10:14:41.270] info: [BookStoreService] Deleting all books for user: 158317a0-b686-4a1a-ba57-3f2e9468b1c5
+[10:14:41.270] info: [ApiClient] ➡️  REQUEST
+[10:14:41.684] info: [ApiClient] ⬅️  RESPONSE
+[10:14:41.685] info: [AccountService] Deleting user: 158317a0-b686-4a1a-ba57-3f2e9468b1c5
+[10:14:41.686] info: [ApiClient] ➡️  REQUEST
+[10:14:42.079] info: [ApiClient] ⬅️  RESPONSE

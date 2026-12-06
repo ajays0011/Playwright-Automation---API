@@ -1,0 +1,11 @@
+[10:14:12.434] info: [Fixtures] API Client created
+[10:14:12.435] debug: [TestHelpers] Generated unique username: delete_pos_v0o4xmx8
+[10:14:12.435] info: [AccountService] Creating user: delete_pos_v0o4xmx8
+[10:14:12.435] info: [ApiClient] ➡️  REQUEST
+[10:14:13.139] info: [ApiClient] ⬅️  RESPONSE
+[10:14:13.147] debug: [TokenManager] Custom credentials set for user: delete_pos_v0o4xmx8
+[10:14:13.147] info: [TokenManager] Generating token for user: delete_pos_v0o4xmx8 on dev
+[10:14:14.598] info: [TokenManager] Token generated successfully. Expires: 2026-12-13T10:14:13.197Z
+[10:14:14.598] info: [AccountService] Deleting user: 8e99583c-73bd-40e6-925f-f9f850e5a4e3
+[10:14:14.598] info: [ApiClient] ➡️  REQUEST
+[10:14:15.232] info: [ApiClient] ⬅️  RESPONSE

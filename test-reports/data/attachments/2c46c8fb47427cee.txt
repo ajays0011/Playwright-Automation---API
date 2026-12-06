@@ -1,0 +1,25 @@
+[10:14:26.857] debug: [TestHelpers] Generated unique username: testuser_scarjs4s
+[10:14:26.858] info: [AccountService] Creating user: testuser_scarjs4s
+[10:14:26.858] info: [ApiClient] ➡️  REQUEST
+[10:14:27.879] info: [ApiClient] ⬅️  RESPONSE
+[10:14:27.888] info: [AccountService] User created successfully: ff517aa3-8674-4d30-abb0-835a1ecd12eb
+[10:14:27.889] info: [Fixtures] Test user created: ff517aa3-8674-4d30-abb0-835a1ecd12eb (testuser_scarjs4s)
+[10:14:27.889] debug: [TokenManager] Custom credentials set for user: testuser_scarjs4s
+[10:14:27.889] info: [TokenManager] Generating token for user: testuser_scarjs4s on dev
+[10:14:28.727] info: [TokenManager] Token generated successfully. Expires: 2026-12-13T10:14:27.941Z
+[10:14:28.727] debug: [ApiClient] Auth token set: eyJhbGciOiJIUzI1NiIs...
+[10:14:28.728] debug: [TokenManager] Custom credentials set for user: testuser_scarjs4s
+[10:14:28.728] info: [TokenManager] Generating token for user: testuser_scarjs4s on dev
+[10:14:29.499] info: [TokenManager] Token generated successfully. Expires: 2026-12-13T10:14:28.784Z
+[10:14:29.499] debug: [ApiClient] Auth token set: eyJhbGciOiJIUzI1NiIs...
+[10:14:29.499] info: [Fixtures] Authenticated API Client created with token for user: testuser_scarjs4s
+[10:14:29.500] info: [AccountService] Getting user profile: ff517aa3-8674-4d30-abb0-835a1ecd12eb
+[10:14:29.501] info: [ApiClient] ➡️  REQUEST
+[10:14:30.411] info: [ApiClient] ⬅️  RESPONSE
+[10:14:30.418] debug: [TokenManager] Custom credentials set for user: testuser_scarjs4s
+[10:14:30.418] debug: [TokenManager] Returning cached token
+[10:14:30.418] debug: [ApiClient] Auth token set: eyJhbGciOiJIUzI1NiIs...
+[10:14:30.419] info: [AccountService] Deleting user: ff517aa3-8674-4d30-abb0-835a1ecd12eb
+[10:14:30.419] info: [ApiClient] ➡️  REQUEST
+[10:14:30.616] warn: [ApiClient] ⬅️  RESPONSE
+[10:14:30.617] info: [Fixtures] Test user cleaned up: ff517aa3-8674-4d30-abb0-835a1ecd12eb
