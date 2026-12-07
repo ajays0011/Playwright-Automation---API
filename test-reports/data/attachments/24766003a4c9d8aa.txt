@@ -1,0 +1,33 @@
+[11:21:19.934] debug: [TestHelpers] Generated unique username: testuser_zx5k5t6b
+[11:21:19.935] info: [AccountService] Creating user: testuser_zx5k5t6b
+[11:21:19.935] info: [ApiClient] ➡️  REQUEST
+[11:21:20.909] info: [ApiClient] ⬅️  RESPONSE
+[11:21:20.910] info: [AccountService] User created successfully: 7dd0e2bd-d21e-41f4-8c22-7a33eab11d1f
+[11:21:20.910] info: [Fixtures] Test user created: 7dd0e2bd-d21e-41f4-8c22-7a33eab11d1f (testuser_zx5k5t6b)
+[11:21:20.910] debug: [TokenManager] Custom credentials set for user: testuser_zx5k5t6b
+[11:21:20.911] info: [TokenManager] Generating token for user: testuser_zx5k5t6b on dev
+[11:21:21.767] info: [TokenManager] Token generated successfully. Expires: 2026-12-14T11:21:20.962Z
+[11:21:21.767] debug: [ApiClient] Auth token set: eyJhbGciOiJIUzI1NiIs...
+[11:21:21.768] debug: [TokenManager] Custom credentials set for user: testuser_zx5k5t6b
+[11:21:21.768] info: [TokenManager] Generating token for user: testuser_zx5k5t6b on dev
+[11:21:23.946] info: [TokenManager] Token generated successfully. Expires: 2026-12-14T11:21:21.820Z
+[11:21:23.946] debug: [ApiClient] Auth token set: eyJhbGciOiJIUzI1NiIs...
+[11:21:23.946] info: [Fixtures] Authenticated API Client created with token for user: testuser_zx5k5t6b
+[11:21:23.947] info: [AccountService] Getting user profile: invalid-uuid
+[11:21:23.947] info: [ApiClient] ➡️  REQUEST
+[11:21:24.041] warn: [ApiClient] ⬅️  RESPONSE
+[11:21:24.043] warn: [ApiClient] Received 401, attempting token refresh and retry...
+[11:21:24.043] info: [TokenManager] Forcing token refresh
+[11:21:24.043] debug: [TokenManager] Token invalidated
+[11:21:24.043] info: [TokenManager] Generating token for user: testuser_zx5k5t6b on dev
+[11:21:25.345] info: [TokenManager] Token generated successfully. Expires: 2026-12-14T11:21:24.094Z
+[11:21:25.345] debug: [ApiClient] Auth token set: eyJhbGciOiJIUzI1NiIs...
+[11:21:25.345] info: [ApiClient] ➡️  REQUEST
+[11:21:25.438] warn: [ApiClient] ⬅️  RESPONSE
+[11:21:25.440] debug: [TokenManager] Custom credentials set for user: testuser_zx5k5t6b
+[11:21:25.440] debug: [TokenManager] Returning cached token
+[11:21:25.440] debug: [ApiClient] Auth token set: eyJhbGciOiJIUzI1NiIs...
+[11:21:25.440] info: [AccountService] Deleting user: 7dd0e2bd-d21e-41f4-8c22-7a33eab11d1f
+[11:21:25.440] info: [ApiClient] ➡️  REQUEST
+[11:21:27.185] warn: [ApiClient] ⬅️  RESPONSE
+[11:21:27.187] info: [Fixtures] Test user cleaned up: 7dd0e2bd-d21e-41f4-8c22-7a33eab11d1f

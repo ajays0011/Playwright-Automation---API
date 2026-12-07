@@ -1,0 +1,13 @@
+{
+  "method": "PUT",
+  "url": "/BookStore/v1/Books/9781449325862",
+  "headers": {
+    "Content-Type": "application/json",
+    "Accept": "application/json",
+    "Authorization": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyTmFtZSI6InJlcGxfbnhfZmg1ZDBvOGYiLCJwYXNzd29yZCI6IlRlc3RAajdicXhpM3MxQSIsImlhdCI6MTc5NjY0MjU1NH0.jJ9PiaxM09mQlchvUa5oS5-rgM7pRnWJKsOWFAom1ew"
+  },
+  "body": {
+    "userId": "9400ccb4-4a6f-45b9-935b-d686f8cb657f",
+    "isbn": "0000000000000"
+  }
+}

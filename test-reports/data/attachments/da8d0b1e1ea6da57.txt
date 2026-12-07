@@ -1,0 +1,6 @@
+[11:21:18.797] info: [Fixtures] API Client created
+[11:21:18.798] info: [AccountService] Checking authorization for user: auth_chk_aurjgud8
+[11:21:18.798] info: [ApiClient] ➡️  REQUEST
+[11:21:18.948] info: [ApiClient] ⬅️  RESPONSE
+[11:21:18.953] debug: [SchemaValidator] SchemaValidator initialized with AJV
+[11:21:18.971] debug: [SchemaValidator] Schema validation passed

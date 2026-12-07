@@ -1,0 +1,4 @@
+[11:22:01.958] info: [Fixtures] API Client created
+[11:22:01.959] info: [BookStoreService] Fetching book with ISBN: invalid-isbn
+[11:22:01.959] info: [ApiClient] ➡️  REQUEST
+[11:22:02.047] warn: [ApiClient] ⬅️  RESPONSE
