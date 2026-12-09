@@ -1,0 +1,25 @@
+[14:41:00.557] debug: [TestHelpers] Generated unique username: testuser_oqtw1mwm
+[14:41:00.558] info: [AccountService] Creating user: testuser_oqtw1mwm
+[14:41:00.559] info: [ApiClient] ➡️  REQUEST
+[14:41:01.602] info: [ApiClient] ⬅️  RESPONSE
+[14:41:01.611] info: [AccountService] User created successfully: fd229152-811c-4f9e-9a17-73cf247c6fda
+[14:41:01.611] info: [Fixtures] Test user created: fd229152-811c-4f9e-9a17-73cf247c6fda (testuser_oqtw1mwm)
+[14:41:01.612] debug: [TokenManager] Custom credentials set for user: testuser_oqtw1mwm
+[14:41:01.612] info: [TokenManager] Generating token for user: testuser_oqtw1mwm on dev
+[14:41:02.999] info: [TokenManager] Token generated successfully. Expires: 2026-12-16T14:41:01.690Z
+[14:41:02.999] debug: [ApiClient] Auth token set: eyJhbGciOiJIUzI1NiIs...
+[14:41:03.000] debug: [TokenManager] Custom credentials set for user: testuser_oqtw1mwm
+[14:41:03.000] info: [TokenManager] Generating token for user: testuser_oqtw1mwm on dev
+[14:41:03.983] info: [TokenManager] Token generated successfully. Expires: 2026-12-16T14:41:03.077Z
+[14:41:03.983] debug: [ApiClient] Auth token set: eyJhbGciOiJIUzI1NiIs...
+[14:41:03.984] info: [Fixtures] Authenticated API Client created with token for user: testuser_oqtw1mwm
+[14:41:03.985] info: [AccountService] Getting user profile: fd229152-811c-4f9e-9a17-73cf247c6fda
+[14:41:03.985] info: [ApiClient] ➡️  REQUEST
+[14:41:04.315] info: [ApiClient] ⬅️  RESPONSE
+[14:41:04.323] debug: [TokenManager] Custom credentials set for user: testuser_oqtw1mwm
+[14:41:04.323] debug: [TokenManager] Returning cached token
+[14:41:04.324] debug: [ApiClient] Auth token set: eyJhbGciOiJIUzI1NiIs...
+[14:41:04.324] info: [AccountService] Deleting user: fd229152-811c-4f9e-9a17-73cf247c6fda
+[14:41:04.324] info: [ApiClient] ➡️  REQUEST
+[14:41:04.564] warn: [ApiClient] ⬅️  RESPONSE
+[14:41:04.565] info: [Fixtures] Test user cleaned up: fd229152-811c-4f9e-9a17-73cf247c6fda

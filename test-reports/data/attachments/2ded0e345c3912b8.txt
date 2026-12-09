@@ -1,0 +1,33 @@
+[14:40:14.262] debug: [TestHelpers] Generated unique username: testuser_lmsbcfbx
+[14:40:14.263] info: [AccountService] Creating user: testuser_lmsbcfbx
+[14:40:14.263] info: [ApiClient] ➡️  REQUEST
+[14:40:15.431] info: [ApiClient] ⬅️  RESPONSE
+[14:40:15.433] info: [AccountService] User created successfully: 6c038e4c-46ec-4bc0-a3da-59ca595d30b3
+[14:40:15.433] info: [Fixtures] Test user created: 6c038e4c-46ec-4bc0-a3da-59ca595d30b3 (testuser_lmsbcfbx)
+[14:40:15.433] debug: [TokenManager] Custom credentials set for user: testuser_lmsbcfbx
+[14:40:15.434] info: [TokenManager] Generating token for user: testuser_lmsbcfbx on dev
+[14:40:16.936] info: [TokenManager] Token generated successfully. Expires: 2026-12-16T14:40:15.510Z
+[14:40:16.936] debug: [ApiClient] Auth token set: eyJhbGciOiJIUzI1NiIs...
+[14:40:16.936] debug: [TokenManager] Custom credentials set for user: testuser_lmsbcfbx
+[14:40:16.936] info: [TokenManager] Generating token for user: testuser_lmsbcfbx on dev
+[14:40:18.439] info: [TokenManager] Token generated successfully. Expires: 2026-12-16T14:40:17.012Z
+[14:40:18.439] debug: [ApiClient] Auth token set: eyJhbGciOiJIUzI1NiIs...
+[14:40:18.439] info: [Fixtures] Authenticated API Client created with token for user: testuser_lmsbcfbx
+[14:40:18.440] info: [AccountService] Getting user profile: invalid-uuid
+[14:40:18.441] info: [ApiClient] ➡️  REQUEST
+[14:40:18.590] warn: [ApiClient] ⬅️  RESPONSE
+[14:40:18.591] warn: [ApiClient] Received 401, attempting token refresh and retry...
+[14:40:18.591] info: [TokenManager] Forcing token refresh
+[14:40:18.592] debug: [TokenManager] Token invalidated
+[14:40:18.592] info: [TokenManager] Generating token for user: testuser_lmsbcfbx on dev
+[14:40:20.215] info: [TokenManager] Token generated successfully. Expires: 2026-12-16T14:40:18.668Z
+[14:40:20.215] debug: [ApiClient] Auth token set: eyJhbGciOiJIUzI1NiIs...
+[14:40:20.215] info: [ApiClient] ➡️  REQUEST
+[14:40:20.400] warn: [ApiClient] ⬅️  RESPONSE
+[14:40:20.402] debug: [TokenManager] Custom credentials set for user: testuser_lmsbcfbx
+[14:40:20.403] debug: [TokenManager] Returning cached token
+[14:40:20.403] debug: [ApiClient] Auth token set: eyJhbGciOiJIUzI1NiIs...
+[14:40:20.403] info: [AccountService] Deleting user: 6c038e4c-46ec-4bc0-a3da-59ca595d30b3
+[14:40:20.403] info: [ApiClient] ➡️  REQUEST
+[14:40:22.386] warn: [ApiClient] ⬅️  RESPONSE
+[14:40:22.388] info: [Fixtures] Test user cleaned up: 6c038e4c-46ec-4bc0-a3da-59ca595d30b3
