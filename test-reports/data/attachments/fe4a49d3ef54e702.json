@@ -1,0 +1,18 @@
+{
+  "statusCode": 200,
+  "responseTime": "242ms",
+  "headers": {
+    "server": "nginx/1.17.10 (Ubuntu)",
+    "date": "Thu, 10 Dec 2026 16:46:53 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "content-length": "92",
+    "connection": "keep-alive",
+    "x-powered-by": "Express",
+    "etag": "W/\"5c-8Yi/e6AkL/a5eCscwXhAXRDPwSw\""
+  },
+  "body": {
+    "userId": "321514f4-a6ad-48ee-b271-b0fbc2cfc540",
+    "username": "clear_all_tevhmdgu",
+    "books": []
+  }
+}
