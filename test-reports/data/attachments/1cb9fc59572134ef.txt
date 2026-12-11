@@ -1,0 +1,27 @@
+[18:00:11.160] debug: [TestHelpers] Generated unique username: testuser_h3uytcfd
+[18:00:11.161] info: [AccountService] Creating user: testuser_h3uytcfd
+[18:00:11.161] info: [ApiClient] ➡️  REQUEST
+[18:00:12.442] info: [ApiClient] ⬅️  RESPONSE
+[18:00:12.451] info: [AccountService] User created successfully: 53ca6643-b658-4494-9e41-df24d78f4754
+[18:00:12.451] info: [Fixtures] Test user created: 53ca6643-b658-4494-9e41-df24d78f4754 (testuser_h3uytcfd)
+[18:00:12.451] debug: [TokenManager] Custom credentials set for user: testuser_h3uytcfd
+[18:00:12.452] info: [TokenManager] Generating token for user: testuser_h3uytcfd on dev
+[18:00:13.813] info: [TokenManager] Token generated successfully. Expires: 2026-12-18T18:00:12.528Z
+[18:00:13.813] debug: [ApiClient] Auth token set: eyJhbGciOiJIUzI1NiIs...
+[18:00:13.814] debug: [TokenManager] Custom credentials set for user: testuser_h3uytcfd
+[18:00:13.815] info: [TokenManager] Generating token for user: testuser_h3uytcfd on dev
+[18:00:14.769] info: [TokenManager] Token generated successfully. Expires: 2026-12-18T18:00:13.891Z
+[18:00:14.769] debug: [ApiClient] Auth token set: eyJhbGciOiJIUzI1NiIs...
+[18:00:14.769] info: [Fixtures] Authenticated API Client created with token for user: testuser_h3uytcfd
+[18:00:14.770] info: [AccountService] Getting user profile: 53ca6643-b658-4494-9e41-df24d78f4754
+[18:00:14.770] info: [ApiClient] ➡️  REQUEST
+[18:00:16.667] info: [ApiClient] ⬅️  RESPONSE
+[18:00:16.674] debug: [SchemaValidator] SchemaValidator initialized with AJV
+[18:00:16.694] debug: [SchemaValidator] Schema validation passed
+[18:00:16.696] debug: [TokenManager] Custom credentials set for user: testuser_h3uytcfd
+[18:00:16.696] debug: [TokenManager] Returning cached token
+[18:00:16.696] debug: [ApiClient] Auth token set: eyJhbGciOiJIUzI1NiIs...
+[18:00:16.696] info: [AccountService] Deleting user: 53ca6643-b658-4494-9e41-df24d78f4754
+[18:00:16.696] info: [ApiClient] ➡️  REQUEST
+[18:00:17.054] warn: [ApiClient] ⬅️  RESPONSE
+[18:00:17.056] info: [Fixtures] Test user cleaned up: 53ca6643-b658-4494-9e41-df24d78f4754

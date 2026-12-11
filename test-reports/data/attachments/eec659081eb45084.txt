@@ -1,0 +1,8 @@
+[17:59:38.420] info: [Fixtures] API Client created
+[17:59:38.421] debug: [TestHelpers] Generated unique username: dup_user_8s2hcn0j
+[17:59:38.421] info: [AccountService] Creating user: dup_user_8s2hcn0j
+[17:59:38.421] info: [ApiClient] ➡️  REQUEST
+[17:59:39.027] info: [ApiClient] ⬅️  RESPONSE
+[17:59:39.029] info: [AccountService] Creating user: dup_user_8s2hcn0j
+[17:59:39.029] info: [ApiClient] ➡️  REQUEST
+[17:59:39.597] warn: [ApiClient] ⬅️  RESPONSE

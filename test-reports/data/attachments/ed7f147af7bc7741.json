@@ -1,0 +1,17 @@
+{
+  "method": "POST",
+  "url": "/BookStore/v1/Books",
+  "headers": {
+    "Content-Type": "application/json",
+    "Accept": "application/json",
+    "Authorization": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyTmFtZSI6ImFkZF90aW1lXzA4bzM5ZGNwIiwicGFzc3dvcmQiOiJUZXN0QHQ4MTBja3Y4MUEiLCJpYXQiOjE3OTcwMTIwODZ9.i9Eu1nxfWNVt9BIRV3oRWCCSbm0X185IYjd5WLBKBPE"
+  },
+  "body": {
+    "userId": "8bf69dc2-465b-4610-840d-508ae2575402",
+    "collectionOfIsbns": [
+      {
+        "isbn": "9781449325862"
+      }
+    ]
+  }
+}

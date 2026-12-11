@@ -1,0 +1,9 @@
+{
+  "method": "GET",
+  "url": "/Account/v1/User/db22d607-1fc0-4883-9084-2f6c25f00bc6",
+  "headers": {
+    "Content-Type": "application/json",
+    "Accept": "application/json",
+    "Authorization": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyTmFtZSI6InRlc3R1c2VyXzRrNjZxZmJwIiwicGFzc3dvcmQiOiJUZXN0QHV3YmJleTU1MUEiLCJpYXQiOjE3OTcwMTIwMzN9.OPm13EjzpR1mryM7jhykw0A94Y4mBB43xirJ2o7ROU8"
+  }
+}

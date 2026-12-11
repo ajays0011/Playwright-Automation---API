@@ -1,0 +1,25 @@
+[18:00:35.606] debug: [TestHelpers] Generated unique username: testuser_rbtop2ka
+[18:00:35.606] info: [AccountService] Creating user: testuser_rbtop2ka
+[18:00:35.607] info: [ApiClient] ➡️  REQUEST
+[18:00:36.482] info: [ApiClient] ⬅️  RESPONSE
+[18:00:36.490] info: [AccountService] User created successfully: e27dd443-906a-4580-9c04-04693800afdb
+[18:00:36.490] info: [Fixtures] Test user created: e27dd443-906a-4580-9c04-04693800afdb (testuser_rbtop2ka)
+[18:00:36.491] debug: [TokenManager] Custom credentials set for user: testuser_rbtop2ka
+[18:00:36.491] info: [TokenManager] Generating token for user: testuser_rbtop2ka on dev
+[18:00:37.326] info: [TokenManager] Token generated successfully. Expires: 2026-12-18T18:00:36.567Z
+[18:00:37.326] debug: [ApiClient] Auth token set: eyJhbGciOiJIUzI1NiIs...
+[18:00:37.327] debug: [TokenManager] Custom credentials set for user: testuser_rbtop2ka
+[18:00:37.327] info: [TokenManager] Generating token for user: testuser_rbtop2ka on dev
+[18:00:38.275] info: [TokenManager] Token generated successfully. Expires: 2026-12-18T18:00:37.403Z
+[18:00:38.275] debug: [ApiClient] Auth token set: eyJhbGciOiJIUzI1NiIs...
+[18:00:38.275] info: [Fixtures] Authenticated API Client created with token for user: testuser_rbtop2ka
+[18:00:38.276] info: [AccountService] Getting user profile: e27dd443-906a-4580-9c04-04693800afdb
+[18:00:38.276] info: [ApiClient] ➡️  REQUEST
+[18:00:39.348] info: [ApiClient] ⬅️  RESPONSE
+[18:00:39.355] debug: [TokenManager] Custom credentials set for user: testuser_rbtop2ka
+[18:00:39.356] debug: [TokenManager] Returning cached token
+[18:00:39.356] debug: [ApiClient] Auth token set: eyJhbGciOiJIUzI1NiIs...
+[18:00:39.356] info: [AccountService] Deleting user: e27dd443-906a-4580-9c04-04693800afdb
+[18:00:39.356] info: [ApiClient] ➡️  REQUEST
+[18:00:39.621] warn: [ApiClient] ⬅️  RESPONSE
+[18:00:39.623] info: [Fixtures] Test user cleaned up: e27dd443-906a-4580-9c04-04693800afdb
