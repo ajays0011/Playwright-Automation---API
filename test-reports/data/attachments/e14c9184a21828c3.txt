@@ -1,0 +1,33 @@
+[16:49:27.996] debug: [TestHelpers] Generated unique username: testuser_9okmdqtg
+[16:49:27.997] info: [AccountService] Creating user: testuser_9okmdqtg
+[16:49:27.997] info: [ApiClient] ➡️  REQUEST
+[16:49:28.835] info: [ApiClient] ⬅️  RESPONSE
+[16:49:28.837] info: [AccountService] User created successfully: 21ca379b-5409-43ba-b54b-b2acfc7a9566
+[16:49:28.837] info: [Fixtures] Test user created: 21ca379b-5409-43ba-b54b-b2acfc7a9566 (testuser_9okmdqtg)
+[16:49:28.837] debug: [TokenManager] Custom credentials set for user: testuser_9okmdqtg
+[16:49:28.837] info: [TokenManager] Generating token for user: testuser_9okmdqtg on dev
+[16:49:30.181] info: [TokenManager] Token generated successfully. Expires: 2026-12-19T16:49:28.883Z
+[16:49:30.181] debug: [ApiClient] Auth token set: eyJhbGciOiJIUzI1NiIs...
+[16:49:30.182] debug: [TokenManager] Custom credentials set for user: testuser_9okmdqtg
+[16:49:30.182] info: [TokenManager] Generating token for user: testuser_9okmdqtg on dev
+[16:49:31.373] info: [TokenManager] Token generated successfully. Expires: 2026-12-19T16:49:30.227Z
+[16:49:31.373] debug: [ApiClient] Auth token set: eyJhbGciOiJIUzI1NiIs...
+[16:49:31.373] info: [Fixtures] Authenticated API Client created with token for user: testuser_9okmdqtg
+[16:49:31.374] info: [AccountService] Getting user profile: 2282228b-4d1d-414a-85e9-7edf56398628
+[16:49:31.374] info: [ApiClient] ➡️  REQUEST
+[16:49:31.474] warn: [ApiClient] ⬅️  RESPONSE
+[16:49:31.475] warn: [ApiClient] Received 401, attempting token refresh and retry...
+[16:49:31.475] info: [TokenManager] Forcing token refresh
+[16:49:31.475] debug: [TokenManager] Token invalidated
+[16:49:31.475] info: [TokenManager] Generating token for user: testuser_9okmdqtg on dev
+[16:49:32.802] info: [TokenManager] Token generated successfully. Expires: 2026-12-19T16:49:31.519Z
+[16:49:32.802] debug: [ApiClient] Auth token set: eyJhbGciOiJIUzI1NiIs...
+[16:49:32.802] info: [ApiClient] ➡️  REQUEST
+[16:49:32.897] warn: [ApiClient] ⬅️  RESPONSE
+[16:49:32.899] debug: [TokenManager] Custom credentials set for user: testuser_9okmdqtg
+[16:49:32.899] debug: [TokenManager] Returning cached token
+[16:49:32.900] debug: [ApiClient] Auth token set: eyJhbGciOiJIUzI1NiIs...
+[16:49:32.900] info: [AccountService] Deleting user: 21ca379b-5409-43ba-b54b-b2acfc7a9566
+[16:49:32.900] info: [ApiClient] ➡️  REQUEST
+[16:49:34.623] warn: [ApiClient] ⬅️  RESPONSE
+[16:49:34.625] info: [Fixtures] Test user cleaned up: 21ca379b-5409-43ba-b54b-b2acfc7a9566
