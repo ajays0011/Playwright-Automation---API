@@ -1,0 +1,20 @@
+[15:54:47.193] debug: [TestHelpers] Generated unique username: repl_nx_cfl4nayr
+[15:54:47.193] info: [AccountService] Creating user: repl_nx_cfl4nayr
+[15:54:47.193] info: [ApiClient] ➡️  REQUEST
+[15:54:47.894] info: [ApiClient] ⬅️  RESPONSE
+[15:54:47.895] debug: [TokenManager] Custom credentials set for user: repl_nx_cfl4nayr
+[15:54:47.895] info: [TokenManager] Generating token for user: repl_nx_cfl4nayr on dev
+[15:54:48.895] info: [TokenManager] Token generated successfully. Expires: 2026-12-20T15:54:47.982Z
+[15:54:48.895] debug: [ApiClient] Auth token set: eyJhbGciOiJIUzI1NiIs...
+[15:54:48.895] info: [BookStoreService] Adding books to user collection
+[15:54:48.895] info: [ApiClient] ➡️  REQUEST
+[15:54:49.989] info: [ApiClient] ⬅️  RESPONSE
+[15:54:49.990] info: [BookStoreService] Replacing book 9781449325862 in collection
+[15:54:49.990] info: [ApiClient] ➡️  REQUEST
+[15:54:50.145] warn: [ApiClient] ⬅️  RESPONSE
+[15:54:50.147] info: [BookStoreService] Deleting all books for user: 40cc7843-dc4e-4199-85ed-dcd5686bdce7
+[15:54:50.147] info: [ApiClient] ➡️  REQUEST
+[15:54:50.651] info: [ApiClient] ⬅️  RESPONSE
+[15:54:50.652] info: [AccountService] Deleting user: 40cc7843-dc4e-4199-85ed-dcd5686bdce7
+[15:54:50.652] info: [ApiClient] ➡️  REQUEST
+[15:54:51.118] info: [ApiClient] ⬅️  RESPONSE

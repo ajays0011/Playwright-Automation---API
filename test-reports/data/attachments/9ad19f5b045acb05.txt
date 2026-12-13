@@ -1,0 +1,25 @@
+[15:53:58.226] debug: [TestHelpers] Generated unique username: testuser_0b3yn8oj
+[15:53:58.226] info: [AccountService] Creating user: testuser_0b3yn8oj
+[15:53:58.226] info: [ApiClient] ➡️  REQUEST
+[15:53:59.096] info: [ApiClient] ⬅️  RESPONSE
+[15:53:59.097] info: [AccountService] User created successfully: fe34ed53-c9cc-423f-a67c-0f1a9ecf289d
+[15:53:59.097] info: [Fixtures] Test user created: fe34ed53-c9cc-423f-a67c-0f1a9ecf289d (testuser_0b3yn8oj)
+[15:53:59.097] debug: [TokenManager] Custom credentials set for user: testuser_0b3yn8oj
+[15:53:59.097] info: [TokenManager] Generating token for user: testuser_0b3yn8oj on dev
+[15:54:00.935] info: [TokenManager] Token generated successfully. Expires: 2026-12-20T15:53:59.185Z
+[15:54:00.935] debug: [ApiClient] Auth token set: eyJhbGciOiJIUzI1NiIs...
+[15:54:00.936] debug: [TokenManager] Custom credentials set for user: testuser_0b3yn8oj
+[15:54:00.936] info: [TokenManager] Generating token for user: testuser_0b3yn8oj on dev
+[15:54:02.215] info: [TokenManager] Token generated successfully. Expires: 2026-12-20T15:54:01.025Z
+[15:54:02.215] debug: [ApiClient] Auth token set: eyJhbGciOiJIUzI1NiIs...
+[15:54:02.215] info: [Fixtures] Authenticated API Client created with token for user: testuser_0b3yn8oj
+[15:54:02.215] info: [AccountService] Getting user profile: fe34ed53-c9cc-423f-a67c-0f1a9ecf289d
+[15:54:02.216] info: [ApiClient] ➡️  REQUEST
+[15:54:03.872] info: [ApiClient] ⬅️  RESPONSE
+[15:54:03.874] debug: [TokenManager] Custom credentials set for user: testuser_0b3yn8oj
+[15:54:03.874] debug: [TokenManager] Returning cached token
+[15:54:03.874] debug: [ApiClient] Auth token set: eyJhbGciOiJIUzI1NiIs...
+[15:54:03.874] info: [AccountService] Deleting user: fe34ed53-c9cc-423f-a67c-0f1a9ecf289d
+[15:54:03.874] info: [ApiClient] ➡️  REQUEST
+[15:54:04.217] warn: [ApiClient] ⬅️  RESPONSE
+[15:54:04.219] info: [Fixtures] Test user cleaned up: fe34ed53-c9cc-423f-a67c-0f1a9ecf289d
