@@ -1,0 +1,7 @@
+[17:13:20.879] info: [Fixtures] API Client created
+[17:13:20.880] debug: [TestHelpers] Generated unique username: create_schema_pyzzhrbp
+[17:13:20.880] info: [AccountService] Creating user: create_schema_pyzzhrbp
+[17:13:20.880] info: [ApiClient] ➡️  REQUEST
+[17:13:22.188] info: [ApiClient] ⬅️  RESPONSE
+[17:13:22.193] debug: [SchemaValidator] SchemaValidator initialized with AJV
+[17:13:22.213] debug: [SchemaValidator] Schema validation passed

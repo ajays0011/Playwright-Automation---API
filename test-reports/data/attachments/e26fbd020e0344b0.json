@@ -1,9 +1,0 @@
-{
-  "method": "GET",
-  "url": "/Account/v1/User/00849aec-b0c9-43dd-a8a5-95bd1c118e6c",
-  "headers": {
-    "Content-Type": "application/json",
-    "Accept": "application/json",
-    "Authorization": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyTmFtZSI6InRlc3R1c2VyX2dqbzc1bzNsIiwicGFzc3dvcmQiOiJUZXN0QHJvbGRudzAwMUEiLCJpYXQiOjE3OTcxNzcyNTV9.a1RIYYyxzH2NeYf-IytghvePM4fgogquac90TjhAdF4"
-  }
-}
