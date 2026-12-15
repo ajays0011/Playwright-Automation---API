@@ -1,0 +1,12 @@
+{
+  "method": "PUT",
+  "url": "/BookStore/v1/Books/9781449325862",
+  "headers": {
+    "Content-Type": "application/json",
+    "Accept": "application/json"
+  },
+  "body": {
+    "userId": "5e5e58e5-ac2d-4ff1-a327-6630d3b5eb7f",
+    "isbn": "9781449331818"
+  }
+}

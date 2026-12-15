@@ -1,0 +1,18 @@
+{
+  "statusCode": 201,
+  "responseTime": "1087ms",
+  "headers": {
+    "server": "nginx/1.17.10 (Ubuntu)",
+    "date": "Tue, 15 Dec 2026 21:32:49 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "content-length": "91",
+    "connection": "keep-alive",
+    "x-powered-by": "Express",
+    "etag": "W/\"5b-6Hk9rmka7/rk9SauskOhsH5mFLg\""
+  },
+  "body": {
+    "userID": "744ccb31-cc98-4e37-a3a7-c13129f7a6f9",
+    "username": "testuser_fkaaixml",
+    "books": []
+  }
+}
