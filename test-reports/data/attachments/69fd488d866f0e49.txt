@@ -1,0 +1,10 @@
+[13:26:26.009] info: [Fixtures] API Client created
+[13:26:26.009] info: [BookStoreService] Fetching book with ISBN: 9781449325862
+[13:26:26.009] info: [ApiClient] ➡️  REQUEST
+[13:26:26.124] info: [ApiClient] ⬅️  RESPONSE
+[13:26:26.126] info: [BookStoreService] Fetching book with ISBN: 9781449331818
+[13:26:26.126] info: [ApiClient] ➡️  REQUEST
+[13:26:26.240] info: [ApiClient] ⬅️  RESPONSE
+[13:26:26.242] info: [BookStoreService] Fetching book with ISBN: 9781593275846
+[13:26:26.242] info: [ApiClient] ➡️  REQUEST
+[13:26:26.364] info: [ApiClient] ⬅️  RESPONSE
