@@ -1,0 +1,33 @@
+[08:20:56.682] debug: [TestHelpers] Generated unique username: testuser_zait22de
+[08:20:56.682] info: [AccountService] Creating user: testuser_zait22de
+[08:20:56.682] info: [ApiClient] ➡️  REQUEST
+[08:20:59.066] info: [ApiClient] ⬅️  RESPONSE
+[08:20:59.067] info: [AccountService] User created successfully: 9a947d26-e0f8-4dec-8ac5-f07cd33f343d
+[08:20:59.067] info: [Fixtures] Test user created: 9a947d26-e0f8-4dec-8ac5-f07cd33f343d (testuser_zait22de)
+[08:20:59.067] debug: [TokenManager] Custom credentials set for user: testuser_zait22de
+[08:20:59.067] info: [TokenManager] Generating token for user: testuser_zait22de on dev
+[08:21:01.599] info: [TokenManager] Token generated successfully. Expires: 2026-12-24T08:20:59.136Z
+[08:21:01.599] debug: [ApiClient] Auth token set: eyJhbGciOiJIUzI1NiIs...
+[08:21:01.600] debug: [TokenManager] Custom credentials set for user: testuser_zait22de
+[08:21:01.600] info: [TokenManager] Generating token for user: testuser_zait22de on dev
+[08:21:03.784] info: [TokenManager] Token generated successfully. Expires: 2026-12-24T08:21:01.671Z
+[08:21:03.784] debug: [ApiClient] Auth token set: eyJhbGciOiJIUzI1NiIs...
+[08:21:03.784] info: [Fixtures] Authenticated API Client created with token for user: testuser_zait22de
+[08:21:03.785] info: [AccountService] Getting user profile: invalid-uuid
+[08:21:03.785] info: [ApiClient] ➡️  REQUEST
+[08:21:03.931] warn: [ApiClient] ⬅️  RESPONSE
+[08:21:03.933] warn: [ApiClient] Received 401, attempting token refresh and retry...
+[08:21:03.933] info: [TokenManager] Forcing token refresh
+[08:21:03.933] debug: [TokenManager] Token invalidated
+[08:21:03.933] info: [TokenManager] Generating token for user: testuser_zait22de on dev
+[08:21:04.903] info: [TokenManager] Token generated successfully. Expires: 2026-12-24T08:21:04.002Z
+[08:21:04.903] debug: [ApiClient] Auth token set: eyJhbGciOiJIUzI1NiIs...
+[08:21:04.903] info: [ApiClient] ➡️  REQUEST
+[08:21:05.047] warn: [ApiClient] ⬅️  RESPONSE
+[08:21:05.051] debug: [TokenManager] Custom credentials set for user: testuser_zait22de
+[08:21:05.051] debug: [TokenManager] Returning cached token
+[08:21:05.051] debug: [ApiClient] Auth token set: eyJhbGciOiJIUzI1NiIs...
+[08:21:05.051] info: [AccountService] Deleting user: 9a947d26-e0f8-4dec-8ac5-f07cd33f343d
+[08:21:05.051] info: [ApiClient] ➡️  REQUEST
+[08:21:07.093] warn: [ApiClient] ⬅️  RESPONSE
+[08:21:07.095] info: [Fixtures] Test user cleaned up: 9a947d26-e0f8-4dec-8ac5-f07cd33f343d
