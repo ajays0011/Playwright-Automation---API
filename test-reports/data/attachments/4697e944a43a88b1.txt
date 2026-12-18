@@ -1,0 +1,20 @@
+[08:03:25.494] debug: [TestHelpers] Generated unique username: rm_book_us8lsbug
+[08:03:25.495] info: [AccountService] Creating user: rm_book_us8lsbug
+[08:03:25.495] info: [ApiClient] ➡️  REQUEST
+[08:03:25.993] info: [ApiClient] ⬅️  RESPONSE
+[08:03:25.995] debug: [TokenManager] Custom credentials set for user: rm_book_us8lsbug
+[08:03:25.995] info: [TokenManager] Generating token for user: rm_book_us8lsbug on dev
+[08:03:26.794] info: [TokenManager] Token generated successfully. Expires: 2026-12-25T08:03:26.070Z
+[08:03:26.794] debug: [ApiClient] Auth token set: eyJhbGciOiJIUzI1NiIs...
+[08:03:26.794] info: [BookStoreService] Adding books to user collection
+[08:03:26.794] info: [ApiClient] ➡️  REQUEST
+[08:03:27.049] info: [ApiClient] ⬅️  RESPONSE
+[08:03:27.050] info: [BookStoreService] Deleting book 9781449325862 from user 19133fc0-7534-4118-8c70-2141ced89cc8
+[08:03:27.050] info: [ApiClient] ➡️  REQUEST
+[08:03:27.507] info: [ApiClient] ⬅️  RESPONSE
+[08:03:27.508] info: [AccountService] Getting user profile: 19133fc0-7534-4118-8c70-2141ced89cc8
+[08:03:27.508] info: [ApiClient] ➡️  REQUEST
+[08:03:27.741] info: [ApiClient] ⬅️  RESPONSE
+[08:03:27.742] info: [AccountService] Deleting user: 19133fc0-7534-4118-8c70-2141ced89cc8
+[08:03:27.742] info: [ApiClient] ➡️  REQUEST
+[08:03:28.217] info: [ApiClient] ⬅️  RESPONSE

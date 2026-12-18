@@ -1,0 +1,25 @@
+[08:02:11.658] debug: [TestHelpers] Generated unique username: testuser_ggpmglyx
+[08:02:11.658] info: [AccountService] Creating user: testuser_ggpmglyx
+[08:02:11.658] info: [ApiClient] ➡️  REQUEST
+[08:02:12.361] info: [ApiClient] ⬅️  RESPONSE
+[08:02:12.363] info: [AccountService] User created successfully: 1751ffaf-69a4-46d5-a59e-62941992a898
+[08:02:12.363] info: [Fixtures] Test user created: 1751ffaf-69a4-46d5-a59e-62941992a898 (testuser_ggpmglyx)
+[08:02:12.363] debug: [TokenManager] Custom credentials set for user: testuser_ggpmglyx
+[08:02:12.363] info: [TokenManager] Generating token for user: testuser_ggpmglyx on dev
+[08:02:13.231] info: [TokenManager] Token generated successfully. Expires: 2026-12-25T08:02:12.439Z
+[08:02:13.231] debug: [ApiClient] Auth token set: eyJhbGciOiJIUzI1NiIs...
+[08:02:13.232] debug: [TokenManager] Custom credentials set for user: testuser_ggpmglyx
+[08:02:13.232] info: [TokenManager] Generating token for user: testuser_ggpmglyx on dev
+[08:02:14.714] info: [TokenManager] Token generated successfully. Expires: 2026-12-25T08:02:13.308Z
+[08:02:14.714] debug: [ApiClient] Auth token set: eyJhbGciOiJIUzI1NiIs...
+[08:02:14.714] info: [Fixtures] Authenticated API Client created with token for user: testuser_ggpmglyx
+[08:02:14.715] info: [AccountService] Getting user profile: 1751ffaf-69a4-46d5-a59e-62941992a898
+[08:02:14.715] info: [ApiClient] ➡️  REQUEST
+[08:02:16.429] info: [ApiClient] ⬅️  RESPONSE
+[08:02:16.432] debug: [TokenManager] Custom credentials set for user: testuser_ggpmglyx
+[08:02:16.433] debug: [TokenManager] Returning cached token
+[08:02:16.433] debug: [ApiClient] Auth token set: eyJhbGciOiJIUzI1NiIs...
+[08:02:16.433] info: [AccountService] Deleting user: 1751ffaf-69a4-46d5-a59e-62941992a898
+[08:02:16.433] info: [ApiClient] ➡️  REQUEST
+[08:02:16.766] warn: [ApiClient] ⬅️  RESPONSE
+[08:02:16.767] info: [Fixtures] Test user cleaned up: 1751ffaf-69a4-46d5-a59e-62941992a898

@@ -1,0 +1,6 @@
+[08:01:52.535] info: [Fixtures] API Client created
+[08:01:52.536] info: [AccountService] Checking authorization for user: auth_chk_ugitvb15
+[08:01:52.536] info: [ApiClient] ➡️  REQUEST
+[08:01:52.976] info: [ApiClient] ⬅️  RESPONSE
+[08:01:52.981] debug: [SchemaValidator] SchemaValidator initialized with AJV
+[08:01:52.999] debug: [SchemaValidator] Schema validation passed
