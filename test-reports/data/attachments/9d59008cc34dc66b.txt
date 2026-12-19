@@ -1,0 +1,6 @@
+[07:44:40.671] info: [Fixtures] API Client created
+[07:44:40.672] info: [AccountService] Generating token for user: auth_pos_ggx8fg2w
+[07:44:40.672] info: [ApiClient] ➡️  REQUEST
+[07:44:42.283] info: [ApiClient] ⬅️  RESPONSE
+[07:44:42.289] debug: [SchemaValidator] SchemaValidator initialized with AJV
+[07:44:42.311] debug: [SchemaValidator] Schema validation passed

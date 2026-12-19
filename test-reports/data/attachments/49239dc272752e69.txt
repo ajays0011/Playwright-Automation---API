@@ -1,7 +1,0 @@
-[08:02:09.099] info: [Fixtures] API Client created
-[08:02:09.100] debug: [TestHelpers] Generated unique username: create_schema_e5qy0mvr
-[08:02:09.100] info: [AccountService] Creating user: create_schema_e5qy0mvr
-[08:02:09.100] info: [ApiClient] ➡️  REQUEST
-[08:02:10.024] info: [ApiClient] ⬅️  RESPONSE
-[08:02:10.029] debug: [SchemaValidator] SchemaValidator initialized with AJV
-[08:02:10.048] debug: [SchemaValidator] Schema validation passed

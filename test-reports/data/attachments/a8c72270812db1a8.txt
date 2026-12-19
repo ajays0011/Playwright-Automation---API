@@ -1,0 +1,11 @@
+[07:45:22.490] info: [Fixtures] API Client created
+[07:45:22.490] debug: [TestHelpers] Generated unique username: delete_pos_jvzqzssl
+[07:45:22.490] info: [AccountService] Creating user: delete_pos_jvzqzssl
+[07:45:22.491] info: [ApiClient] ➡️  REQUEST
+[07:45:23.618] info: [ApiClient] ⬅️  RESPONSE
+[07:45:23.626] debug: [TokenManager] Custom credentials set for user: delete_pos_jvzqzssl
+[07:45:23.626] info: [TokenManager] Generating token for user: delete_pos_jvzqzssl on dev
+[07:45:25.142] info: [TokenManager] Token generated successfully. Expires: 2026-12-26T07:45:23.677Z
+[07:45:25.142] info: [AccountService] Deleting user: 9f26c387-b79e-4610-af54-2448c0b110dd
+[07:45:25.142] info: [ApiClient] ➡️  REQUEST
+[07:45:25.699] info: [ApiClient] ⬅️  RESPONSE
