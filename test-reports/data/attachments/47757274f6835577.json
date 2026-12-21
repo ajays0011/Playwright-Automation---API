@@ -1,9 +1,0 @@
-{
-  "method": "DELETE",
-  "url": "/BookStore/v1/Books",
-  "headers": {
-    "Content-Type": "application/json",
-    "Accept": "application/json",
-    "Authorization": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyTmFtZSI6ImNsZWFyX2FsbF9sa2IyeXJ5cyIsInBhc3N3b3JkIjoiVGVzdEB0c3E0Z2oweDFBIiwiaWF0IjoxNzk3NzUzMzk2fQ.EsJRJ--LrXMBmyJ0fl0LyJ5KVLgCLW7No9p4QzHn0IQ"
-  }
-}

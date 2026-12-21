@@ -1,0 +1,20 @@
+[08:46:53.670] debug: [TestHelpers] Generated unique username: clear_all_qt330soi
+[08:46:53.670] info: [AccountService] Creating user: clear_all_qt330soi
+[08:46:53.670] info: [ApiClient] ➡️  REQUEST
+[08:46:54.132] info: [ApiClient] ⬅️  RESPONSE
+[08:46:54.134] debug: [TokenManager] Custom credentials set for user: clear_all_qt330soi
+[08:46:54.134] info: [TokenManager] Generating token for user: clear_all_qt330soi on dev
+[08:46:54.970] info: [TokenManager] Token generated successfully. Expires: 2026-12-28T08:46:54.180Z
+[08:46:54.970] debug: [ApiClient] Auth token set: eyJhbGciOiJIUzI1NiIs...
+[08:46:54.970] info: [BookStoreService] Adding books to user collection
+[08:46:54.970] info: [ApiClient] ➡️  REQUEST
+[08:46:55.896] info: [ApiClient] ⬅️  RESPONSE
+[08:46:55.898] info: [BookStoreService] Deleting all books for user: 779beda4-fa39-4206-88f7-d180ddacf6cd
+[08:46:55.898] info: [ApiClient] ➡️  REQUEST
+[08:46:56.307] info: [ApiClient] ⬅️  RESPONSE
+[08:46:56.309] info: [AccountService] Getting user profile: 779beda4-fa39-4206-88f7-d180ddacf6cd
+[08:46:56.309] info: [ApiClient] ➡️  REQUEST
+[08:46:56.499] info: [ApiClient] ⬅️  RESPONSE
+[08:46:56.501] info: [AccountService] Deleting user: 779beda4-fa39-4206-88f7-d180ddacf6cd
+[08:46:56.501] info: [ApiClient] ➡️  REQUEST
+[08:46:57.019] info: [ApiClient] ⬅️  RESPONSE
