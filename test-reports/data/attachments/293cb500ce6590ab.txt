@@ -1,0 +1,14 @@
+[08:42:04.015] debug: [TestHelpers] Generated unique username: del_nx_bod1zuos
+[08:42:04.015] info: [AccountService] Creating user: del_nx_bod1zuos
+[08:42:04.015] info: [ApiClient] ➡️  REQUEST
+[08:42:04.534] info: [ApiClient] ⬅️  RESPONSE
+[08:42:04.536] debug: [TokenManager] Custom credentials set for user: del_nx_bod1zuos
+[08:42:04.536] info: [TokenManager] Generating token for user: del_nx_bod1zuos on dev
+[08:42:05.369] info: [TokenManager] Token generated successfully. Expires: 2026-12-30T08:42:04.589Z
+[08:42:05.369] debug: [ApiClient] Auth token set: eyJhbGciOiJIUzI1NiIs...
+[08:42:05.370] info: [BookStoreService] Deleting book 9781449325862 from user bf21ba88-ec63-4204-af2f-93541d5005f4
+[08:42:05.370] info: [ApiClient] ➡️  REQUEST
+[08:42:06.585] warn: [ApiClient] ⬅️  RESPONSE
+[08:42:06.588] info: [AccountService] Deleting user: bf21ba88-ec63-4204-af2f-93541d5005f4
+[08:42:06.588] info: [ApiClient] ➡️  REQUEST
+[08:42:07.013] info: [ApiClient] ⬅️  RESPONSE

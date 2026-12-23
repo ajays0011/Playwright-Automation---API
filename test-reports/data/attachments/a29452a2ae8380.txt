@@ -1,0 +1,7 @@
+[08:41:03.387] info: [Fixtures] API Client created
+[08:41:03.388] debug: [TestHelpers] Generated unique username: create_schema_mz5has3d
+[08:41:03.388] info: [AccountService] Creating user: create_schema_mz5has3d
+[08:41:03.389] info: [ApiClient] ➡️  REQUEST
+[08:41:04.184] info: [ApiClient] ⬅️  RESPONSE
+[08:41:04.191] debug: [SchemaValidator] SchemaValidator initialized with AJV
+[08:41:04.213] debug: [SchemaValidator] Schema validation passed

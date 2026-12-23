@@ -1,0 +1,9 @@
+{
+  "method": "DELETE",
+  "url": "/Account/v1/User/a5707761-3b54-4665-9bf5-2b0f84f89704",
+  "headers": {
+    "Content-Type": "application/json",
+    "Accept": "application/json",
+    "Authorization": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyTmFtZSI6InRlc3R1c2VyX3prcjN4N2l1IiwicGFzc3dvcmQiOiJUZXN0QGV5Nzh3dDAwMUEiLCJpYXQiOjE3OTgwMTUyNzJ9.JEbGWX6MVcZ4y9ad4W57YZgYAKnLJ4n-rIQ1XrpR830"
+  }
+}

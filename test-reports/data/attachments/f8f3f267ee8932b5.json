@@ -1,0 +1,12 @@
+{
+  "method": "POST",
+  "url": "/Account/v1/Authorized",
+  "headers": {
+    "Content-Type": "application/json",
+    "Accept": "application/json"
+  },
+  "body": {
+    "userName": "auth_chk_kf4f8b0f",
+    "password": "Test@oz5bbzbc1A"
+  }
+}

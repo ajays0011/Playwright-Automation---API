@@ -1,0 +1,14 @@
+[08:42:01.142] debug: [TestHelpers] Generated unique username: add_empty_85km75ni
+[08:42:01.142] info: [AccountService] Creating user: add_empty_85km75ni
+[08:42:01.142] info: [ApiClient] ➡️  REQUEST
+[08:42:01.750] info: [ApiClient] ⬅️  RESPONSE
+[08:42:01.751] debug: [TokenManager] Custom credentials set for user: add_empty_85km75ni
+[08:42:01.752] info: [TokenManager] Generating token for user: add_empty_85km75ni on dev
+[08:42:02.733] info: [TokenManager] Token generated successfully. Expires: 2026-12-30T08:42:01.804Z
+[08:42:02.733] debug: [ApiClient] Auth token set: eyJhbGciOiJIUzI1NiIs...
+[08:42:02.733] info: [BookStoreService] Adding books to user collection
+[08:42:02.733] info: [ApiClient] ➡️  REQUEST
+[08:42:02.841] warn: [ApiClient] ⬅️  RESPONSE
+[08:42:02.843] info: [AccountService] Deleting user: 6b2596d0-e78d-4357-b46b-8593bdbc8ca7
+[08:42:02.843] info: [ApiClient] ➡️  REQUEST
+[08:42:03.997] info: [ApiClient] ⬅️  RESPONSE
