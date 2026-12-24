@@ -1,0 +1,33 @@
+[08:42:08.224] debug: [TestHelpers] Generated unique username: testuser_cknovpsz
+[08:42:08.224] info: [AccountService] Creating user: testuser_cknovpsz
+[08:42:08.225] info: [ApiClient] ➡️  REQUEST
+[08:42:08.689] info: [ApiClient] ⬅️  RESPONSE
+[08:42:08.691] info: [AccountService] User created successfully: 0ee5b560-af19-444c-9833-7c02efdf0572
+[08:42:08.691] info: [Fixtures] Test user created: 0ee5b560-af19-444c-9833-7c02efdf0572 (testuser_cknovpsz)
+[08:42:08.691] debug: [TokenManager] Custom credentials set for user: testuser_cknovpsz
+[08:42:08.691] info: [TokenManager] Generating token for user: testuser_cknovpsz on dev
+[08:42:09.476] info: [TokenManager] Token generated successfully. Expires: 2026-12-31T08:42:08.735Z
+[08:42:09.476] debug: [ApiClient] Auth token set: eyJhbGciOiJIUzI1NiIs...
+[08:42:09.477] debug: [TokenManager] Custom credentials set for user: testuser_cknovpsz
+[08:42:09.477] info: [TokenManager] Generating token for user: testuser_cknovpsz on dev
+[08:42:10.539] info: [TokenManager] Token generated successfully. Expires: 2026-12-31T08:42:09.520Z
+[08:42:10.539] debug: [ApiClient] Auth token set: eyJhbGciOiJIUzI1NiIs...
+[08:42:10.539] info: [Fixtures] Authenticated API Client created with token for user: testuser_cknovpsz
+[08:42:10.539] info: [BookStoreService] Adding books to user collection
+[08:42:10.540] info: [ApiClient] ➡️  REQUEST
+[08:42:10.639] warn: [ApiClient] ⬅️  RESPONSE
+[08:42:10.640] warn: [ApiClient] Received 401, attempting token refresh and retry...
+[08:42:10.641] info: [TokenManager] Forcing token refresh
+[08:42:10.641] debug: [TokenManager] Token invalidated
+[08:42:10.641] info: [TokenManager] Generating token for user: testuser_cknovpsz on dev
+[08:42:12.227] info: [TokenManager] Token generated successfully. Expires: 2026-12-31T08:42:10.685Z
+[08:42:12.227] debug: [ApiClient] Auth token set: eyJhbGciOiJIUzI1NiIs...
+[08:42:12.227] info: [ApiClient] ➡️  REQUEST
+[08:42:12.320] warn: [ApiClient] ⬅️  RESPONSE
+[08:42:12.322] debug: [TokenManager] Custom credentials set for user: testuser_cknovpsz
+[08:42:12.322] debug: [TokenManager] Returning cached token
+[08:42:12.323] debug: [ApiClient] Auth token set: eyJhbGciOiJIUzI1NiIs...
+[08:42:12.323] info: [AccountService] Deleting user: 0ee5b560-af19-444c-9833-7c02efdf0572
+[08:42:12.323] info: [ApiClient] ➡️  REQUEST
+[08:42:13.698] warn: [ApiClient] ⬅️  RESPONSE
+[08:42:13.699] info: [Fixtures] Test user cleaned up: 0ee5b560-af19-444c-9833-7c02efdf0572

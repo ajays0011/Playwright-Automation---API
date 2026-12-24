@@ -1,0 +1,6 @@
+[08:37:46.712] info: [Fixtures] API Client created
+[08:37:46.713] info: [AccountService] Generating token for user: nonexistent_user_def_999
+[08:37:46.714] info: [ApiClient] ➡️  REQUEST
+[08:37:47.764] info: [ApiClient] ⬅️  RESPONSE
+[08:37:47.782] debug: [SchemaValidator] SchemaValidator initialized with AJV
+[08:37:47.814] warn: [SchemaValidator] Schema validation failed with 1 error(s)

@@ -1,0 +1,17 @@
+[08:42:31.475] debug: [TestHelpers] Generated unique username: add_time_5y6cgypy
+[08:42:31.475] info: [AccountService] Creating user: add_time_5y6cgypy
+[08:42:31.476] info: [ApiClient] ➡️  REQUEST
+[08:42:31.984] info: [ApiClient] ⬅️  RESPONSE
+[08:42:31.985] debug: [TokenManager] Custom credentials set for user: add_time_5y6cgypy
+[08:42:31.985] info: [TokenManager] Generating token for user: add_time_5y6cgypy on dev
+[08:42:32.890] info: [TokenManager] Token generated successfully. Expires: 2026-12-31T08:42:32.029Z
+[08:42:32.890] debug: [ApiClient] Auth token set: eyJhbGciOiJIUzI1NiIs...
+[08:42:32.890] info: [BookStoreService] Adding books to user collection
+[08:42:32.891] info: [ApiClient] ➡️  REQUEST
+[08:42:33.080] info: [ApiClient] ⬅️  RESPONSE
+[08:42:33.082] info: [BookStoreService] Deleting all books for user: fa77ebe1-de9b-4e0b-8adc-cc5b248d52f9
+[08:42:33.082] info: [ApiClient] ➡️  REQUEST
+[08:42:33.473] info: [ApiClient] ⬅️  RESPONSE
+[08:42:33.474] info: [AccountService] Deleting user: fa77ebe1-de9b-4e0b-8adc-cc5b248d52f9
+[08:42:33.474] info: [ApiClient] ➡️  REQUEST
+[08:42:33.889] info: [ApiClient] ⬅️  RESPONSE
