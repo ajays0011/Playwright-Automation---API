@@ -1,0 +1,25 @@
+[08:54:56.780] debug: [TestHelpers] Generated unique username: testuser_msxa64zq
+[08:54:56.781] info: [AccountService] Creating user: testuser_msxa64zq
+[08:54:56.781] info: [ApiClient] ➡️  REQUEST
+[08:54:57.446] info: [ApiClient] ⬅️  RESPONSE
+[08:54:57.457] info: [AccountService] User created successfully: a77140f8-27e7-442e-98de-9fb626df5050
+[08:54:57.457] info: [Fixtures] Test user created: a77140f8-27e7-442e-98de-9fb626df5050 (testuser_msxa64zq)
+[08:54:57.458] debug: [TokenManager] Custom credentials set for user: testuser_msxa64zq
+[08:54:57.458] info: [TokenManager] Generating token for user: testuser_msxa64zq on dev
+[08:54:58.247] info: [TokenManager] Token generated successfully. Expires: 2027-01-01T08:54:57.512Z
+[08:54:58.247] debug: [ApiClient] Auth token set: eyJhbGciOiJIUzI1NiIs...
+[08:54:58.248] debug: [TokenManager] Custom credentials set for user: testuser_msxa64zq
+[08:54:58.248] info: [TokenManager] Generating token for user: testuser_msxa64zq on dev
+[08:54:59.206] info: [TokenManager] Token generated successfully. Expires: 2027-01-01T08:54:58.300Z
+[08:54:59.206] debug: [ApiClient] Auth token set: eyJhbGciOiJIUzI1NiIs...
+[08:54:59.206] info: [Fixtures] Authenticated API Client created with token for user: testuser_msxa64zq
+[08:54:59.207] info: [AccountService] Getting user profile: a77140f8-27e7-442e-98de-9fb626df5050
+[08:54:59.207] info: [ApiClient] ➡️  REQUEST
+[08:55:00.093] info: [ApiClient] ⬅️  RESPONSE
+[08:55:00.100] debug: [TokenManager] Custom credentials set for user: testuser_msxa64zq
+[08:55:00.100] debug: [TokenManager] Returning cached token
+[08:55:00.100] debug: [ApiClient] Auth token set: eyJhbGciOiJIUzI1NiIs...
+[08:55:00.101] info: [AccountService] Deleting user: a77140f8-27e7-442e-98de-9fb626df5050
+[08:55:00.101] info: [ApiClient] ➡️  REQUEST
+[08:55:00.294] warn: [ApiClient] ⬅️  RESPONSE
+[08:55:00.295] info: [Fixtures] Test user cleaned up: a77140f8-27e7-442e-98de-9fb626df5050

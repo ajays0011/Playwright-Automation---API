@@ -1,0 +1,14 @@
+[08:55:11.078] debug: [TestHelpers] Generated unique username: add_bad_isbn_7t3glnoo
+[08:55:11.078] info: [AccountService] Creating user: add_bad_isbn_7t3glnoo
+[08:55:11.079] info: [ApiClient] ➡️  REQUEST
+[08:55:11.575] info: [ApiClient] ⬅️  RESPONSE
+[08:55:11.577] debug: [TokenManager] Custom credentials set for user: add_bad_isbn_7t3glnoo
+[08:55:11.577] info: [TokenManager] Generating token for user: add_bad_isbn_7t3glnoo on dev
+[08:55:12.330] info: [TokenManager] Token generated successfully. Expires: 2027-01-01T08:55:11.628Z
+[08:55:12.330] debug: [ApiClient] Auth token set: eyJhbGciOiJIUzI1NiIs...
+[08:55:12.330] info: [BookStoreService] Adding books to user collection
+[08:55:12.330] info: [ApiClient] ➡️  REQUEST
+[08:55:13.217] warn: [ApiClient] ⬅️  RESPONSE
+[08:55:13.219] info: [AccountService] Deleting user: 7fc7189e-c8fd-4551-9022-0ebbfecc6bfa
+[08:55:13.219] info: [ApiClient] ➡️  REQUEST
+[08:55:13.620] info: [ApiClient] ⬅️  RESPONSE
