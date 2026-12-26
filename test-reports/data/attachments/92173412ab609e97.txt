@@ -1,0 +1,33 @@
+[08:33:37.131] debug: [TestHelpers] Generated unique username: testuser_3gqot5ar
+[08:33:37.131] info: [AccountService] Creating user: testuser_3gqot5ar
+[08:33:37.132] info: [ApiClient] ➡️  REQUEST
+[08:33:37.642] info: [ApiClient] ⬅️  RESPONSE
+[08:33:37.643] info: [AccountService] User created successfully: 641fad8a-e60c-4f15-ac87-630ca254d288
+[08:33:37.643] info: [Fixtures] Test user created: 641fad8a-e60c-4f15-ac87-630ca254d288 (testuser_3gqot5ar)
+[08:33:37.643] debug: [TokenManager] Custom credentials set for user: testuser_3gqot5ar
+[08:33:37.643] info: [TokenManager] Generating token for user: testuser_3gqot5ar on dev
+[08:33:38.439] info: [TokenManager] Token generated successfully. Expires: 2027-01-02T08:33:37.702Z
+[08:33:38.439] debug: [ApiClient] Auth token set: eyJhbGciOiJIUzI1NiIs...
+[08:33:38.440] debug: [TokenManager] Custom credentials set for user: testuser_3gqot5ar
+[08:33:38.440] info: [TokenManager] Generating token for user: testuser_3gqot5ar on dev
+[08:33:39.315] info: [TokenManager] Token generated successfully. Expires: 2027-01-02T08:33:38.499Z
+[08:33:39.315] debug: [ApiClient] Auth token set: eyJhbGciOiJIUzI1NiIs...
+[08:33:39.315] info: [Fixtures] Authenticated API Client created with token for user: testuser_3gqot5ar
+[08:33:39.316] info: [BookStoreService] Adding books to user collection
+[08:33:39.316] info: [ApiClient] ➡️  REQUEST
+[08:33:39.426] warn: [ApiClient] ⬅️  RESPONSE
+[08:33:39.428] warn: [ApiClient] Received 401, attempting token refresh and retry...
+[08:33:39.428] info: [TokenManager] Forcing token refresh
+[08:33:39.428] debug: [TokenManager] Token invalidated
+[08:33:39.428] info: [TokenManager] Generating token for user: testuser_3gqot5ar on dev
+[08:33:40.296] info: [TokenManager] Token generated successfully. Expires: 2027-01-02T08:33:39.486Z
+[08:33:40.296] debug: [ApiClient] Auth token set: eyJhbGciOiJIUzI1NiIs...
+[08:33:40.296] info: [ApiClient] ➡️  REQUEST
+[08:33:40.407] warn: [ApiClient] ⬅️  RESPONSE
+[08:33:40.410] debug: [TokenManager] Custom credentials set for user: testuser_3gqot5ar
+[08:33:40.410] debug: [TokenManager] Returning cached token
+[08:33:40.410] debug: [ApiClient] Auth token set: eyJhbGciOiJIUzI1NiIs...
+[08:33:40.410] info: [AccountService] Deleting user: 641fad8a-e60c-4f15-ac87-630ca254d288
+[08:33:40.410] info: [ApiClient] ➡️  REQUEST
+[08:33:41.423] warn: [ApiClient] ⬅️  RESPONSE
+[08:33:41.424] info: [Fixtures] Test user cleaned up: 641fad8a-e60c-4f15-ac87-630ca254d288

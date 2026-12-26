@@ -1,0 +1,20 @@
+[08:34:08.388] debug: [TestHelpers] Generated unique username: clear_all_c3coymql
+[08:34:08.388] info: [AccountService] Creating user: clear_all_c3coymql
+[08:34:08.388] info: [ApiClient] ➡️  REQUEST
+[08:34:08.963] info: [ApiClient] ⬅️  RESPONSE
+[08:34:08.964] debug: [TokenManager] Custom credentials set for user: clear_all_c3coymql
+[08:34:08.964] info: [TokenManager] Generating token for user: clear_all_c3coymql on dev
+[08:34:09.786] info: [TokenManager] Token generated successfully. Expires: 2027-01-02T08:34:09.023Z
+[08:34:09.786] debug: [ApiClient] Auth token set: eyJhbGciOiJIUzI1NiIs...
+[08:34:09.787] info: [BookStoreService] Adding books to user collection
+[08:34:09.787] info: [ApiClient] ➡️  REQUEST
+[08:34:10.011] info: [ApiClient] ⬅️  RESPONSE
+[08:34:10.012] info: [BookStoreService] Deleting all books for user: 2060e4e5-814e-4ffe-912a-8764fa4889e0
+[08:34:10.012] info: [ApiClient] ➡️  REQUEST
+[08:34:10.478] info: [ApiClient] ⬅️  RESPONSE
+[08:34:10.479] info: [AccountService] Getting user profile: 2060e4e5-814e-4ffe-912a-8764fa4889e0
+[08:34:10.480] info: [ApiClient] ➡️  REQUEST
+[08:34:10.691] info: [ApiClient] ⬅️  RESPONSE
+[08:34:10.693] info: [AccountService] Deleting user: 2060e4e5-814e-4ffe-912a-8764fa4889e0
+[08:34:10.693] info: [ApiClient] ➡️  REQUEST
+[08:34:11.185] info: [ApiClient] ⬅️  RESPONSE
